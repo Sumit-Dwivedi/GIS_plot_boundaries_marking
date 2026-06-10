@@ -1,3 +1,4 @@
 data/*
 output_spreadsheets/
-
+__pycache__/
+*.pyc
